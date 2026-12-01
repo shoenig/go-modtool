@@ -1,9 +1,9 @@
 module github.com/shoenig/go-modtool
 
-go 1.26.0
+go 1.27
 
 require (
-	cattlecloud.net/go/babycli v0.2.0
+	cattlecloud.net/go/babycli v0.2.3
 	github.com/BurntSushi/toml v1.6.0
 	github.com/hashicorp/go-set/v3 v3.0.1
 	github.com/shoenig/semantic v1.2.1
@@ -12,7 +12,7 @@ require (
 )
 
 require (
-	cattlecloud.net/go/stacks v1.1.0 // indirect
+	cattlecloud.net/go/stacks v1.1.3 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/shoenig/regexplus v0.3.0 // indirect
 )
